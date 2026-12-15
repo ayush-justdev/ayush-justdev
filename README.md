@@ -37,7 +37,6 @@ I'm a Computer Science & AI student interested in **software development, Androi
 
 ### Development & APIs
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square\&logo=android\&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square\&logo=android-studio\&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)

@@ -9,7 +9,11 @@
 
 <br />
 
-> I am a **B.Tech Computer Science & AI** student at **VIT Pune** who enjoys building software, understanding database and backend systems, experimenting with new technologies, and turning practical ideas into clear, reliable digital experiences.
+> **B.Tech Computer Science & AI** student at **VIT Pune** focused on practical software engineering — building full-stack web platforms, native Java Android apps, relational database systems, and applied AI-powered tools.
+
+### Engineering Bio
+
+I enjoy turning real-world problem statements into clean, reliable software. Across academic and hackathon builds, I focus on structured backend logic, database integrity, responsive UI/UX engineering, and continuous learning across Java, Python, C/C++, modern web stacks, Android development, and intelligent systems.
 
 <div align="center">
   <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />

@@ -80,4 +80,4 @@ Web-based venue discovery and booking platform for local spots such as turfs, ha
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ayush-thakur-vit/) · [Instagram](https://www.instagram.com/i.m.ayush_555/)
+[LinkedIn](https://www.linkedin.com/in/ayush-thakur-vit/) · [Instagram](https://www.instagram.com/ayush._.innerverse/)

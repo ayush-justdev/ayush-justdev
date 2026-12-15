@@ -1,82 +1,114 @@
-# Hi, I'm Ayush 👋
+<div align="center">
+  <img src="assets/profile/hero-obsidian-neural.svg" width="100%" alt="Ayush Thakur — Computer Science &amp; AI | VIT Pune" />
+  <br /><br />
+  <a href="https://www.linkedin.com/in/ayush-thakur-vit/"><img src="assets/icons/btn-linkedin.svg" width="152" alt="LinkedIn" /></a>
+  <a href="https://github.com/ayush-justdev"><img src="assets/icons/btn-github.svg" width="152" alt="GitHub" /></a>
+  <a href="https://github.com/ayush-justdev/ayush-portfolio"><img src="assets/icons/btn-portfolio.svg" width="152" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/ayush._.innerverse/"><img src="assets/icons/btn-instagram.svg" width="152" alt="Instagram" /></a>
+</div>
 
-### Computer Science & AI Student | Android Developer | Java & C++
+<br />
 
-I'm a Computer Science & AI student interested in **software development, Android applications, and AI**. I enjoy building practical projects and learning by turning ideas into working applications.
+> I am a **B.Tech Computer Science & AI** student at **VIT Pune** who enjoys building software, understanding database and backend systems, experimenting with new technologies, and turning practical ideas into clear, reliable digital experiences.
 
----
+<div align="center">
+  <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />
+</div>
 
-## About Me
+## Engineering Interests
 
-* 🎓 Computer Science & AI student at VIT Pune
-* 📱 Interested in Android development
-* 💻 Practicing Data Structures & Algorithms
-* 🤖 Exploring AI and intelligent applications
-* 🗄️ Working with SQL and APIs
-* 🏆 Member of the Hackathon Club
-* 🛠️ Building academic and personal projects
+<div align="center">
+  <img src="assets/profile/engineering-interests.svg" width="100%" alt="Engineering Interests: Software Engineering, Artificial Intelligence, Database Systems, Android Development, Full-Stack Development, UI/UX Engineering" />
+</div>
 
----
+<div align="center">
+  <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />
+</div>
 
-## Tech Stack
+## Technical Toolkit
 
-### Languages
+<div align="center">
+  <img src="assets/skills/programming.svg" width="414" alt="Programming Languages: C, C++, Java, Python" />
+  <img src="assets/skills/web.svg" width="414" alt="Web Development: HTML5, CSS3, JavaScript, PHP" />
+  <img src="assets/skills/android.svg" width="414" alt="Android Development: Android Studio, Android SDK, Volley, SQLite" />
+  <img src="assets/skills/databases.svg" width="414" alt="Database Technologies: SQL, MySQL, Oracle Database, PL/SQL" />
+  <img src="assets/skills/tools.svg" width="414" alt="Development Tools: Git, GitHub, VS Code, Firebase Auth" />
+  <img src="assets/skills/concepts.svg" width="414" alt="Computer Science Concepts: OOP, DSA, REST API Integration, DBMS, UI/UX" />
+</div>
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+<div align="center">
+  <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />
+</div>
 
-### Web
+## Selected Projects
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)
+<table>
+  <tr>
+    <td>
+      <img src="assets/icons/proj-ledger.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; <strong>AURORA LEDGER</strong><br />
+      Privacy compliance and data governance engine inspired by GDPR Article 17 — evaluates item-level retention policies, enforces legal holds, defaults to dry-run execution, and records immutable PL/SQL audit logs.<br />
+      <code>Oracle&nbsp;AI&nbsp;Database&nbsp;26ai</code> &nbsp;<code>Java&nbsp;SE&nbsp;11</code> &nbsp;<code>JDBC</code> &nbsp;<code>PL/SQL</code> &nbsp;<code>HTML/CSS/JS</code><br /><br />
+      <a href="https://github.com/ayush-justdev/aurora-ledger"><img src="assets/icons/btn-repo.svg" width="126" align="absmiddle" alt="Repository — AURORA LEDGER" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="assets/icons/proj-transit.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; <strong>PETH — Pune Metro</strong><br />
+      Audio-first Pune Metro transit and heritage explainer built for a hackathon — supports Station, In-Train, and Exit modes, English/Hindi/Marathi audio output, grounded Search &amp; Maps receipts, and offline station packs.<br />
+      <code>TypeScript</code> &nbsp;<code>React&nbsp;19</code> &nbsp;<code>Express</code> &nbsp;<code>Vite</code> &nbsp;<code>Tailwind&nbsp;CSS</code> &nbsp;<code>Google&nbsp;GenAI&nbsp;SDK</code><br /><br />
+      <a href="https://github.com/ayush-justdev/peth-pune"><img src="assets/icons/btn-repo.svg" width="126" align="absmiddle" alt="Repository — PETH Pune" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="assets/icons/proj-venue.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; <strong>SpotOnJalgaon</strong><br />
+      Full-stack local venue discovery and booking platform for turfs, libraries, marriage halls, and gaming zones — pairs customer discovery and booking state tracking with an owner/admin management workflow.<br />
+      <code>PHP</code> &nbsp;<code>MySQL</code> &nbsp;<code>HTML5</code> &nbsp;<code>CSS3</code> &nbsp;<code>JavaScript</code> &nbsp;<code>Bootstrap&nbsp;5</code><br /><br />
+      <a href="https://github.com/ayush-justdev/SpotOnJalgaon"><img src="assets/icons/btn-repo.svg" width="126" align="absmiddle" alt="Repository — SpotOnJalgaon" /></a> &nbsp;<a href="https://spotonjalgaon.great-site.net/?i=1"><img src="assets/icons/btn-live.svg" width="118" align="absmiddle" alt="Live Demo — SpotOnJalgaon" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="assets/icons/proj-agri.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; <strong>AgriSmart</strong><br />
+      Android smart agriculture companion delivering live weather telemetry, regional crop guidance, and mandi market prices across multilingual themes — with image-based disease detection marked as planned future work.<br />
+      <code>Java&nbsp;11</code> &nbsp;<code>Android&nbsp;SDK</code> &nbsp;<code>Volley</code> &nbsp;<code>SQLite</code> &nbsp;<code>OpenWeatherMap</code> &nbsp;<code>Firebase</code><br /><br />
+      <a href="https://github.com/ayush-justdev/AgriSmart"><img src="assets/icons/btn-repo.svg" width="126" align="absmiddle" alt="Repository — AgriSmart" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="assets/icons/proj-studio.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp; <strong>Personal Portfolio</strong><br />
+      Interactive developer portfolio engineered with choreographed SVG intro motion, CSS 3D project stage cards, keyboard-accessible terminal navigation, native modal dialogs, and reduced-motion fallbacks.<br />
+      <code>HTML5</code> &nbsp;<code>CSS3</code> &nbsp;<code>JavaScript</code> &nbsp;<code>Canvas&nbsp;2D</code> &nbsp;<code>Web&nbsp;Audio&nbsp;API</code><br /><br />
+      <a href="https://github.com/ayush-justdev/ayush-portfolio"><img src="assets/icons/btn-repo.svg" width="126" align="absmiddle" alt="Repository — Personal Portfolio" /></a>
+    </td>
+  </tr>
+</table>
 
-### Development & APIs
+<div align="center">
+  <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />
+</div>
 
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square\&logo=android-studio\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+## GitHub Activity
 
-### Tools
+<div align="center">
+  <img src="assets/profile/github-activity.svg" width="414" alt="GitHub Contribution Activity: 26 contributions across 8 active days, 6 public repositories" />
+  <img src="assets/profile/language-profile.svg" width="414" alt="Verified Repository Language Distribution across 6 public repositories" />
+  <img src="assets/profile/exploring-a.svg" width="414" alt="Currently Exploring: Artificial Intelligence &amp; ML, Data Structures &amp; Algorithms, Advanced Java" />
+  <img src="assets/profile/exploring-b.svg" width="414" alt="Currently Exploring: Database Systems, Software Architecture, Full-Stack Engineering" />
+</div>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square\&logo=visual-studio-code\&logoColor=white)
-![Turbo C++](https://img.shields.io/badge/Turbo%20C++-1F4E79?style=flat-square)
-
----
-
-## Featured Projects
-
-### 🌾 AgriSmart
-
-Android application focused on providing useful agricultural information and tools.
-
-**Tech:** Java · Android Studio · REST APIs
-
-### 📍 SpotOnJalgaon
-
-Web-based venue discovery and booking platform for local spots such as turfs, halls, libraries, and gaming zones.
-
-**Tech:** PHP · HTML · CSS · JavaScript · MySQL
-
----
-
-## Currently Learning
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Android Development
-* Database Management
-* AI & Machine Learning
-* Full-Stack Development
-
----
+<div align="center">
+  <img src="assets/diagrams/divider-neural.svg" width="100%" alt="" />
+</div>
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ayush-thakur-vit/) · [Instagram](https://www.instagram.com/ayush._.innerverse/)
+<div align="center">
+  <img src="assets/profile/connect-footer.svg" width="100%" alt="Ayush Thakur — Open to thoughtful engineering conversations and student collaborations" />
+  <br /><br />
+  <a href="https://www.linkedin.com/in/ayush-thakur-vit/"><img src="assets/icons/btn-linkedin.svg" width="152" alt="LinkedIn" /></a>
+  <a href="https://github.com/ayush-justdev"><img src="assets/icons/btn-github.svg" width="152" alt="GitHub" /></a>
+  <a href="https://github.com/ayush-justdev/ayush-portfolio"><img src="assets/icons/btn-portfolio.svg" width="152" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/ayush._.innerverse/"><img src="assets/icons/btn-instagram.svg" width="152" alt="Instagram" /></a>
+</div>

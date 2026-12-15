@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="100%" role="img" aria-label="Engineering Interests: Software Engineering, Artificial Intelligence, Database Systems, Android Development, Full-Stack Development, UI/UX Engineering">
+  <defs>
+    <linearGradient id="ei2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B12"/>
+      <stop offset="100%" stop-color="#111522"/>
+    </linearGradient>
+    <radialGradient id="ei2-glow" cx="50%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#22D3EE" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#090B12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ei2-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#171C2B" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="330" rx="14" fill="url(#ei2-bg)"/>
+  <rect width="960" height="330" rx="14" fill="url(#ei2-grid)"/>
+  <rect width="960" height="330" rx="14" fill="url(#ei2-glow)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="14" fill="none" stroke="#232A3E" stroke-width="1.3"/>
+
+  <!-- Subtle Header -->
+  <text x="28" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#A78BFA">ENGINEERING INTERESTS // CONNECTED DOMAINS</text>
+  <text x="932" y="32" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">CS &amp; AI</text>
+  <line x1="28" y1="45" x2="932" y2="45" stroke="#232A3E"/>
+
+  <!-- Subtle Concentric Ring & Circuit Traces -->
+  <circle cx="480" cy="188" r="106" fill="none" stroke="#232A3E" stroke-dasharray="4 5"/>
+  <g fill="none" stroke-width="1.6">
+    <path d="M 418 172 L 352 172 L 316 96 L 284 96" stroke="#8B5CF6" stroke-opacity="0.8"/>
+    <path d="M 412 188 L 284 188" stroke="#22D3EE" stroke-opacity="0.7"/>
+    <path d="M 418 204 L 352 204 L 316 280 L 284 280" stroke="#8B5CF6" stroke-opacity="0.65"/>
+
+    <path d="M 542 172 L 608 172 L 644 96 L 676 96" stroke="#8B5CF6" stroke-opacity="0.65"/>
+    <path d="M 548 188 L 676 188" stroke="#22D3EE" stroke-opacity="0.7"/>
+    <path d="M 542 204 L 608 204 L 644 280 L 676 280" stroke="#8B5CF6" stroke-opacity="0.8"/>
+  </g>
+
+  <!-- Junction Dots -->
+  <circle cx="284" cy="96" r="3.5" fill="#8B5CF6"/>
+  <circle cx="284" cy="188" r="3.5" fill="#22D3EE"/>
+  <circle cx="284" cy="280" r="3.5" fill="#8B5CF6"/>
+  <circle cx="676" cy="96" r="3.5" fill="#8B5CF6"/>
+  <circle cx="676" cy="188" r="3.5" fill="#22D3EE"/>
+  <circle cx="676" cy="280" r="3.5" fill="#8B5CF6"/>
+
+  <!-- Central Core Hub -->
+  <polygon points="480,136 534,162 534,214 480,240 426,214 426,162" fill="#111522" stroke="#8B5CF6" stroke-width="2"/>
+  <polygon points="480,147 524,168 524,208 480,229 436,208 436,168" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="480" y="185" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="800" fill="#F3F4F6">CS &amp; AI</text>
+  <text x="480" y="204" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#9CA3AF">CORE</text>
+
+  <!-- Left 3 Nodes -->
+  <g transform="translate(28, 68)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect width="3.5" height="56" rx="1.75" fill="#8B5CF6"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#A78BFA">01 · ARCHITECTURE</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">Software Engineering</text>
+  </g>
+
+  <g transform="translate(28, 160)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect width="3.5" height="56" rx="1.75" fill="#22D3EE"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#22D3EE">02 · INTELLIGENCE</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">Artificial Intelligence</text>
+  </g>
+
+  <g transform="translate(28, 252)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect width="3.5" height="56" rx="1.75" fill="#8B5CF6"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#A78BFA">03 · DATA SYSTEMS</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">Database Systems</text>
+  </g>
+
+  <!-- Right 3 Nodes -->
+  <g transform="translate(676, 68)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect x="252.5" width="3.5" height="56" rx="1.75" fill="#8B5CF6"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#A78BFA">04 · MOBILE APPS</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">Android Development</text>
+  </g>
+
+  <g transform="translate(676, 160)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect x="252.5" width="3.5" height="56" rx="1.75" fill="#22D3EE"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#22D3EE">05 · END-TO-END WEB</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">Full-Stack Development</text>
+  </g>
+
+  <g transform="translate(676, 252)">
+    <rect width="256" height="56" rx="10" fill="#171C2B" stroke="#232A3E" stroke-width="1.2"/>
+    <rect x="252.5" width="3.5" height="56" rx="1.75" fill="#8B5CF6"/>
+    <text x="20" y="24" font-family="monospace" font-size="10" fill="#A78BFA">06 · PRODUCT CRAFT</text>
+    <text x="20" y="43" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#F3F4F6">UI/UX Engineering</text>
+  </g>
+</svg>

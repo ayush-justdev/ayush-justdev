@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28" width="22" height="22" role="img" aria-label="Database governance icon">
+  <rect width="28" height="28" rx="7" fill="#111522" stroke="#232A3E"/>
+  <path d="M14 6 L20 8.5 V13.5 C20 17.5 17.5 20.5 14 21.8 C10.5 20.5 8 17.5 8 13.5 V8.5 Z" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="14" cy="13.5" r="2" fill="#22D3EE"/>
+</svg>

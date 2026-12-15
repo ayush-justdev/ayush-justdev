@@ -5,7 +5,7 @@
   <a href="https://github.com/ayush-justdev"><img src="assets/icons/btn-github.svg" width="152" alt="GitHub" /></a>
   <a href="https://github.com/ayush-justdev/ayush-portfolio"><img src="assets/icons/btn-portfolio.svg" width="152" alt="Portfolio" /></a>
   <a href="https://www.instagram.com/ayush._.innerverse/"><img src="assets/icons/btn-instagram.svg" width="152" alt="Instagram" /></a>
-</div>
+</div> 
 
 <br />
 
